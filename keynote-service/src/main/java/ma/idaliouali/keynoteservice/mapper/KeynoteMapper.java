@@ -1,7 +1,7 @@
-package com.ms.keynoteservice.mapper;
+package ma.idaliouali.keynoteservice.mapper;
 
-import com.ms.keynoteservice.dto.KeynoteDTO;
-import com.ms.keynoteservice.entity.Keynote;
+import ma.idaliouali.keynoteservice.dto.KeynoteDTO;
+import ma.idaliouali.keynoteservice.entity.Keynote;
 
 public class KeynoteMapper {
 

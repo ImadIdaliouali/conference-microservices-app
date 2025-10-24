@@ -1,7 +1,7 @@
-package com.ms.conferenceservice.client;
+package ma.idaliouali.conferenceservice.client;
 
 
-import com.ms.conferenceservice.dto.KeynoteDTO;
+import ma.idaliouali.conferenceservice.dto.KeynoteDTO;
 import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;

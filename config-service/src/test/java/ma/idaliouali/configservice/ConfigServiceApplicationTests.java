@@ -1,4 +1,4 @@
-package com.elm.configservice;
+package ma.idaliouali.configservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

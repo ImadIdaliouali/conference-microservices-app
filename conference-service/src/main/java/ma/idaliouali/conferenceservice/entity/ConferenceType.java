@@ -1,4 +1,4 @@
-package com.ms.conferenceservice.entity;
+package ma.idaliouali.conferenceservice.entity;
 
 public enum ConferenceType {
     ACADEMY,

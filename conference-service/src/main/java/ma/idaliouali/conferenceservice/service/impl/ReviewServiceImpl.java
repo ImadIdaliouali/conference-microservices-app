@@ -1,10 +1,10 @@
-package com.ms.conferenceservice.service.impl;
+package ma.idaliouali.conferenceservice.service.impl;
 
-import com.ms.conferenceservice.dto.ReviewDTO;
-import com.ms.conferenceservice.entity.Review;
-import com.ms.conferenceservice.mapper.ReviewMapper;
-import com.ms.conferenceservice.repository.ReviewRepository;
-import com.ms.conferenceservice.service.ReviewService;
+import ma.idaliouali.conferenceservice.dto.ReviewDTO;
+import ma.idaliouali.conferenceservice.entity.Review;
+import ma.idaliouali.conferenceservice.mapper.ReviewMapper;
+import ma.idaliouali.conferenceservice.repository.ReviewRepository;
+import ma.idaliouali.conferenceservice.service.ReviewService;
 import lombok.*;
 import org.springframework.stereotype.Service;
 

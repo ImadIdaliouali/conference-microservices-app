@@ -1,6 +1,6 @@
-package com.ms.conferenceservice.service;
+package ma.idaliouali.conferenceservice.service;
 
-import com.ms.conferenceservice.dto.ReviewDTO;
+import ma.idaliouali.conferenceservice.dto.ReviewDTO;
 import java.util.List;
 
 public interface ReviewService {

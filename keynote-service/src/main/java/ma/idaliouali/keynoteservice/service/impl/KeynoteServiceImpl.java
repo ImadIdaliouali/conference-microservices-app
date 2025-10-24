@@ -1,10 +1,10 @@
-package com.ms.keynoteservice.service.impl;
+package ma.idaliouali.keynoteservice.service.impl;
 
-import com.ms.keynoteservice.dto.KeynoteDTO;
-import com.ms.keynoteservice.entity.Keynote;
-import com.ms.keynoteservice.mapper.KeynoteMapper;
-import com.ms.keynoteservice.repository.KeynoteRepository;
-import com.ms.keynoteservice.service.KeynoteService;
+import ma.idaliouali.keynoteservice.dto.KeynoteDTO;
+import ma.idaliouali.keynoteservice.entity.Keynote;
+import ma.idaliouali.keynoteservice.mapper.KeynoteMapper;
+import ma.idaliouali.keynoteservice.repository.KeynoteRepository;
+import ma.idaliouali.keynoteservice.service.KeynoteService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

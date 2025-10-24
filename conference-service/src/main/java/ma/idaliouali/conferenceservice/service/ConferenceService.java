@@ -1,8 +1,8 @@
-package com.ms.conferenceservice.service;
+package ma.idaliouali.conferenceservice.service;
 
-import com.ms.conferenceservice.dto.ConferenceDTO;
-import com.ms.conferenceservice.dto.ReviewDTO;
-import com.ms.conferenceservice.entity.Conference;
+import ma.idaliouali.conferenceservice.dto.ConferenceDTO;
+import ma.idaliouali.conferenceservice.dto.ReviewDTO;
+import ma.idaliouali.conferenceservice.entity.Conference;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

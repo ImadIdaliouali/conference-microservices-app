@@ -1,4 +1,4 @@
-package com.elm.gatewayservice;
+package ma.idaliouali.gatewayservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

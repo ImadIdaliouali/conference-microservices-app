@@ -1,9 +1,9 @@
-package com.ms.conferenceservice;
+package ma.idaliouali.conferenceservice;
 
-import com.ms.conferenceservice.entity.Conference;
-import com.ms.conferenceservice.entity.Review;
-import com.ms.conferenceservice.repository.ConferenceRepository;
-import com.ms.conferenceservice.repository.ReviewRepository;
+import ma.idaliouali.conferenceservice.entity.Conference;
+import ma.idaliouali.conferenceservice.entity.Review;
+import ma.idaliouali.conferenceservice.repository.ConferenceRepository;
+import ma.idaliouali.conferenceservice.repository.ReviewRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

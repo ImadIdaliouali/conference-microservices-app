@@ -1,6 +1,6 @@
-package com.ms.keynoteservice.repository;
+package ma.idaliouali.keynoteservice.repository;
 
-import com.ms.keynoteservice.entity.Keynote;
+import ma.idaliouali.keynoteservice.entity.Keynote;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.rest.core.annotation.RepositoryRestResource;
 

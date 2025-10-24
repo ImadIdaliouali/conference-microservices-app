@@ -1,9 +1,9 @@
-package com.ms.conferenceservice.controller;
+package ma.idaliouali.conferenceservice.controller;
 
-import com.ms.conferenceservice.dto.ConferenceDTO;
-import com.ms.conferenceservice.dto.ReviewDTO;
-import com.ms.conferenceservice.entity.Conference;
-import com.ms.conferenceservice.service.impl.ConferenceServiceImpl;
+import ma.idaliouali.conferenceservice.dto.ConferenceDTO;
+import ma.idaliouali.conferenceservice.dto.ReviewDTO;
+import ma.idaliouali.conferenceservice.entity.Conference;
+import ma.idaliouali.conferenceservice.service.impl.ConferenceServiceImpl;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

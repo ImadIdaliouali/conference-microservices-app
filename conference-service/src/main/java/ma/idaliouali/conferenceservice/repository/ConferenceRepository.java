@@ -1,6 +1,6 @@
-package com.ms.conferenceservice.repository;
+package ma.idaliouali.conferenceservice.repository;
 
-import com.ms.conferenceservice.entity.Conference;
+import ma.idaliouali.conferenceservice.entity.Conference;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

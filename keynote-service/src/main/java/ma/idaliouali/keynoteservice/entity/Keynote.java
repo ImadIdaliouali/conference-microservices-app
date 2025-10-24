@@ -1,4 +1,4 @@
-package com.ms.keynoteservice.entity;
+package ma.idaliouali.keynoteservice.entity;
 
 
 import jakarta.persistence.Entity;

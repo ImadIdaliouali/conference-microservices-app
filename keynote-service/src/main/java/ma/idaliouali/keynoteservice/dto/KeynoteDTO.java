@@ -1,4 +1,4 @@
-package com.ms.keynoteservice.dto;
+package ma.idaliouali.keynoteservice.dto;
 
 import lombok.*;
 

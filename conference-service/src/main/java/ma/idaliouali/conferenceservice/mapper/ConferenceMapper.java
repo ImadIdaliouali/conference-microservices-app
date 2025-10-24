@@ -1,7 +1,7 @@
-package com.ms.conferenceservice.mapper;
+package ma.idaliouali.conferenceservice.mapper;
 
-import com.ms.conferenceservice.dto.ConferenceDTO;
-import com.ms.conferenceservice.entity.Conference;
+import ma.idaliouali.conferenceservice.dto.ConferenceDTO;
+import ma.idaliouali.conferenceservice.entity.Conference;
 
 public class ConferenceMapper {
 

@@ -1,4 +1,4 @@
-package com.ms.keynoteservice;
+package ma.idaliouali.keynoteservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,4 +1,4 @@
-package com.elm.gatewayservice;
+package ma.idaliouali.gatewayservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

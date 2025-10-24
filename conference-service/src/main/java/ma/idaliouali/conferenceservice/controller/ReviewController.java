@@ -1,7 +1,7 @@
-package com.ms.conferenceservice.controller;
+package ma.idaliouali.conferenceservice.controller;
 
-import com.ms.conferenceservice.dto.ReviewDTO;
-import com.ms.conferenceservice.service.ReviewService;
+import ma.idaliouali.conferenceservice.dto.ReviewDTO;
+import ma.idaliouali.conferenceservice.service.ReviewService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,7 +1,7 @@
-package com.ms.keynoteservice;
+package ma.idaliouali.keynoteservice;
 
-import com.ms.keynoteservice.entity.Keynote;
-import com.ms.keynoteservice.repository.KeynoteRepository;
+import ma.idaliouali.keynoteservice.entity.Keynote;
+import ma.idaliouali.keynoteservice.repository.KeynoteRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -1,16 +1,16 @@
-package com.ms.conferenceservice.service.impl;
+package ma.idaliouali.conferenceservice.service.impl;
 
-import com.ms.conferenceservice.client.KeynoteClient;
-import com.ms.conferenceservice.dto.ConferenceDTO;
-import com.ms.conferenceservice.dto.KeynoteDTO;
-import com.ms.conferenceservice.dto.ReviewDTO;
-import com.ms.conferenceservice.entity.Conference;
-import com.ms.conferenceservice.entity.Review;
-import com.ms.conferenceservice.mapper.ConferenceMapper;
-import com.ms.conferenceservice.mapper.ReviewMapper;
-import com.ms.conferenceservice.repository.ConferenceRepository;
-import com.ms.conferenceservice.repository.ReviewRepository;
-import com.ms.conferenceservice.service.ConferenceService;
+import ma.idaliouali.conferenceservice.client.KeynoteClient;
+import ma.idaliouali.conferenceservice.dto.ConferenceDTO;
+import ma.idaliouali.conferenceservice.dto.KeynoteDTO;
+import ma.idaliouali.conferenceservice.dto.ReviewDTO;
+import ma.idaliouali.conferenceservice.entity.Conference;
+import ma.idaliouali.conferenceservice.entity.Review;
+import ma.idaliouali.conferenceservice.mapper.ConferenceMapper;
+import ma.idaliouali.conferenceservice.mapper.ReviewMapper;
+import ma.idaliouali.conferenceservice.repository.ConferenceRepository;
+import ma.idaliouali.conferenceservice.repository.ReviewRepository;
+import ma.idaliouali.conferenceservice.service.ConferenceService;
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Service;
 

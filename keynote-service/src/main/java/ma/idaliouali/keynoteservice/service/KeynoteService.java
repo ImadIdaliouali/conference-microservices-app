@@ -1,6 +1,6 @@
-package com.ms.keynoteservice.service;
+package ma.idaliouali.keynoteservice.service;
 
-import com.ms.keynoteservice.dto.KeynoteDTO;
+import ma.idaliouali.keynoteservice.dto.KeynoteDTO;
 
 import java.util.List;
 

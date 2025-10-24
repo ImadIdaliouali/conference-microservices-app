@@ -1,8 +1,8 @@
-package com.ms.conferenceservice.repository;
+package ma.idaliouali.conferenceservice.repository;
 
-import com.ms.conferenceservice.dto.ReviewDTO;
-import com.ms.conferenceservice.entity.Conference;
-import com.ms.conferenceservice.entity.Review;
+import ma.idaliouali.conferenceservice.dto.ReviewDTO;
+import ma.idaliouali.conferenceservice.entity.Conference;
+import ma.idaliouali.conferenceservice.entity.Review;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

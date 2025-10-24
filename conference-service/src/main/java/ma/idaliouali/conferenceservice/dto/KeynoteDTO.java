@@ -1,4 +1,4 @@
-package com.ms.conferenceservice.dto;
+package ma.idaliouali.conferenceservice.dto;
 
 import lombok.*;
 

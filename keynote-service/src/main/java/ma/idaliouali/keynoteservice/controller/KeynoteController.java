@@ -1,7 +1,7 @@
-package com.ms.keynoteservice.controller;
+package ma.idaliouali.keynoteservice.controller;
 
-import com.ms.keynoteservice.dto.KeynoteDTO;
-import com.ms.keynoteservice.service.KeynoteService;
+import ma.idaliouali.keynoteservice.dto.KeynoteDTO;
+import ma.idaliouali.keynoteservice.service.KeynoteService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

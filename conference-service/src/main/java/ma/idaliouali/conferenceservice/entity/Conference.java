@@ -1,4 +1,4 @@
-package com.ms.conferenceservice.entity;
+package ma.idaliouali.conferenceservice.entity;
 
 
 //son id, son titre, son type (académique ou commerciale), sa date, sa durée, le

@@ -1,4 +1,4 @@
-package com.ms.conferenceservice;
+package ma.idaliouali.conferenceservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
